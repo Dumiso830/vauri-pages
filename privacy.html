@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vauri privacy policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, "Segoe UI", sans-serif; max-width: 760px; margin: 0 auto;
+         padding: 24px 18px 60px; color: #1d2433; }
+  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 28px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { border: 1px solid #cfd6e4; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f1f4fa; } code { background: #f1f4fa; padding: 1px 5px; border-radius: 4px; }
+  .foot { margin-top: 40px; color: #5b6579; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p><strong>Short version: your things stay on your PC. Vauri does not collect personal data and does not track you.</strong></p>
+<p>Publisher: Striver Industries. Contact: <a href="mailto:cliffordmshanga@gmail.com">cliffordmshanga@gmail.com</a></p>
+<h2>What stays on your PC</h2>
+<p>Your notes, documents, files you add to a chat, chats, flashcards, plans, reminders, memory and settings are in an encrypted database in <code>%LOCALAPPDATA%\Vauri</code>. Your AI keys are in Windows Credential Manager. Your licence key and the trial's start time are also kept on your PC. We never receive any of it.</p>
+<h2>What leaves your PC</h2>
+<p>Only in these cases:</p>
+<table><thead><tr><th>When</th><th>What is sent</th><th>To whom</th><th>How to stop it</th></tr></thead><tbody><tr><td>You use an online AI key</td><td>Your question and any text, file or screenshot that goes with it</td><td>The AI company whose key you added, under their terms</td><td>Settings: "This PC"</td></tr><tr><td>You activate your licence, or Vauri re-checks it every two weeks or so when online</td><td>Your licence key, a device ID (a one-way hash of your Windows machine ID, so we cannot read your PC's identity from it), the Vauri version, a device name such as "Windows PC (11)", and your IP address as with any web request. Nothing else.</td><td>Freemius, our licence provider</td><td>Don't activate. The free trial and the Free plan need no internet</td></tr><tr><td>You press Buy</td><td>Your browser opens Freemius's checkout page. What you type there (name, email, payment details) goes to Freemius, not to Vauri and not to us</td><td>Freemius</td><td>Don't press Buy</td></tr><tr><td>Something is read aloud with a natural voice</td><td>The text being read</td><td>Microsoft's voice service</td><td>Choose a Windows voice in More, then Voice, or switch natural voices off</td></tr><tr><td>You press Check for updates (Microsoft Store version)</td><td>A request from Windows asking whether a newer version exists</td><td>Microsoft Store</td><td>Don't press it</td></tr><tr><td>You use the microphone</td><td>Nothing: your speech is turned into text on your PC</td><td>Nobody</td><td></td></tr><tr><td>You download an offline model</td><td>A download request</td><td>Ollama, or Hugging Face for the speech model</td><td>Don't download</td></tr><tr><td>You use Report a problem or Chat with us</td><td>Nothing, until you press Send in your own email app. Vauri only opens a draft addressed to <a href="mailto:cliffordmshanga@gmail.com">cliffordmshanga@gmail.com</a>; you can read and change it first</td><td>Your email provider, then us</td><td>Don't press Send</td></tr></tbody></table>
+<p>Vauri itself has no usage tracking, no analytics and no crash reporting. If you got Vauri from the Microsoft Store, Microsoft may collect its own install and usage statistics under Microsoft's privacy statement; we cannot see your data in that.</p>
+<h2>What Vauri remembers about you</h2>
+<p>So that you don't have to repeat yourself, Vauri picks up simple facts you say in ordinary chat (for example your name, your job or what you like) and keeps them on your PC. It learns only from what you type or say, never from files, pictures or your screen, and nothing from a temporary chat. When you use an online AI, the facts that are remembered, and short lines from earlier chats that bear on your question, are sent to that AI company with the question. You can read and delete every one of them (More, then Memory), turn memory off (More, then Features), or use "This PC" so nothing is sent.</p>
+<h2>The free trial</h2>
+<p>The day you first open Vauri is saved on your PC (in the database, the Windows registry and a small file in <code>C:\ProgramData\Vauri</code>) so the 7 days can be counted offline and are not reset by reinstalling. This is never sent anywhere. "Delete my data" removes your notes and chats but not that small record.</p>
+<h2>The screen helper</h2>
+<p>It looks only when you press a shortcut. It skips password boxes, banking and payment pages and private chat apps (you can edit the list). Pictures are held in memory and thrown away unless you pin them.</p>
+<h2>Your control</h2>
+<ul><li><strong>Export my data</strong> (More, then Your data): one zip file you can open without Vauri.</li><li><strong>Delete my data</strong>: removes your chats, notes, files, memory, keys and settings from this PC.</li><li>Both work with or without a licence.</li></ul>
+<h2>Children</h2>
+<p>Vauri is for people aged 18 and over.</p>
+<h2>Changes</h2>
+<p>If this policy changes, Vauri asks you to accept the updated terms again.</p>
+<p class="foot">Last updated 19 December 2026. Questions: <a href="mailto:cliffordmshanga@gmail.com">cliffordmshanga@gmail.com</a></p>
+</body>
+</html>
